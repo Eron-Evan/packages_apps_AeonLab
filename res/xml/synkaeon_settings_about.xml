@@ -80,6 +80,17 @@
                 android:data="https://github.com/Synkaeon" />
         </Preference>
 
+        <!-- Issue tracker -->
+        <Preference
+            android:key="about_issues"
+            android:title="@string/about_issues_title"
+            android:summary="@string/about_issues_summary"
+            android:icon="@drawable/ic_about_issues">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/Synkaeon/issue_tracker/issues/new/choose" />
+        </Preference>
+
         <!-- Discord -->
         <Preference
             android:key="about_discord"

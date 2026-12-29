@@ -1699,6 +1699,8 @@
     <string name="about_discord_summary">Chat with us on Discord</string>
     <string name="about_github_title" translatable="false">GitHub</string>
     <string name="about_github_summary">Browse our code on GitHub</string>
+    <string name="about_issues_title">Report a bug</string>
+    <string name="about_issues_summary">Report bugs and request features on GitHub</string>
     <string name="about_founders_title">Founders</string>
     <string name="about_team_members_title">Team members</string>
     <string name="about_remembering_title">Remembering</string>
